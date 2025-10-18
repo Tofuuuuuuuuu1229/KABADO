@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Heartfelt Confession</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+            background-image: url('pink_rose_background.jpg'); 
+            background-size: cover; 
+            background-position: center center; 
+            background-repeat: no-repeat; 
+            background-attachment: fixed; 
+            
+            position: relative;
+            z-index: 1;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.4); 
+            z-index: -1; 
+        }
+
+        @media (max-width: 640px) {
+            .p-4 {
+                padding: 1rem;
+            }
+            
+            #inquiry-card {
+                max-width: 95%; 
+                padding: 1.5rem; 
+            }
+
+            #inquiry-card .w-16 {
+                width: 3.5rem; 
+                height: 3.5rem;
+            }
+
+            #inquiry-card h1 {
+                font-size: 1.75rem; 
+            }
+
+            #inquiry-card p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .card-animation {
+            animation: fadeInScale 0.5s ease-out forwards;
+        }
+
+        .btn-shadow {
+            box-shadow: 0 4px 6px -1px rgba(236, 72, 153, 0.3), 0 2px 4px -2px rgba(236, 72, 153, 0.3); 
+            transition: all 0.15s ease-in-out;
+        }
+
+        .btn-shadow:hover {
+            box-shadow: 0 6px 10px -1px rgba(236, 72, 153, 0.4), 0 4px 6px -2px rgba(236, 72, 153, 0.4);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="p-4">
+
+    <div id="inquiry-card" class="card-animation max-w-lg w-full bg-white p-8 md:p-10 rounded-3xl shadow-2xl border border-pink-100/50 text-center">
+
+        <div class="mb-6 flex justify-center">
+            <svg class="w-16 h-16 text-pink-500 fill-pink-500 drop-shadow-md" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </div>
+
+        <h1 class="text-3xl md:text-4xl font-extrabold text-gray-800 leading-tight mb-4">
+            Thank you for accepting my feelings. 
+        </h1>
+
+        <p class="text-lg text-gray-500 mb-8">
+            Kindly check your TikTok and my TikTok repost.
+            <br>
+            <em class="text-sm text-gray-400">P.S. (Hindi ko alam yung isasagot kung okay pa chat po T_T)</em>
+        </p>
+
+    </div>
+
+</body>
+</html>
